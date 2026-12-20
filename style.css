@@ -1,0 +1,209 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    background-color: #080d1f;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+/* Área principal do jogo */
+#jogo {
+    text-align: center;
+    position: relative;
+}
+
+/* Título */
+h1 {
+    color: #45D483;
+    margin-bottom: 20px;
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+/* Tela do jogo */
+canvas {
+    display: block;
+
+    background-color: #101b38;
+    background-image: url("imagens/fundo-espaco.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: 3px solid #55d6ff;
+    border-radius: 8px;
+
+    max-width: 100%;
+    height: auto;
+}
+
+/* Botão de reiniciar */
+#reiniciar {
+    display: none;
+    margin: 10px auto 0;
+    padding: 16px 35px;
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+    background: #007bff;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    transition: 0.2s;
+}
+
+
+
+/* Painel educativo */
+#painelPergunta {
+    display: none;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 85%;
+    max-width: 620px;
+
+    padding: 28px;
+
+    background: rgba(8, 13, 31, 0.96);
+
+    border: 2px solid #55d6ff;
+    border-radius: 12px;
+
+    box-shadow: 0 0 20px rgba(85, 214, 255, 0.2);
+
+    z-index: 10;
+}
+
+/* Categoria e dificuldade */
+#categoriaPergunta {
+    color: #45D483;
+    font-size: 15px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+/* Enunciado */
+#textoPergunta {
+    color: #ffffff;
+    font-size: 22px;
+    line-height: 1.5;
+    margin-bottom: 22px;
+}
+
+/* Alternativas */
+#alternativas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+/* Botões das respostas */
+.alternativa {
+    padding: 14px 10px;
+
+    background: #101b38;
+    color: #ffffff;
+
+    border: 1px solid #55d6ff;
+    border-radius: 8px;
+
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.alternativa:hover {
+    background: #173653;
+    border-color: #45D483;
+}
+
+/* Resultado da resposta */
+#feedbackPergunta {
+    color: #45D483;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-top: 18px;
+}
+
+/* Botão para continuar */
+#continuarPergunta {
+    display: none;
+
+    margin: 18px auto 0;
+    padding: 12px 25px;
+
+    background: #45D483;
+    color: #080d1f;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* Área dos controles do jogo */
+#controlesJogo {
+    display: flex;
+    justify-content: center;
+    margin: 12px auto;
+}
+
+/* Botão de pausa */
+#botaoPausa {
+    padding: 10px 30px;
+
+    background: #101b38;
+    color: #45D483;
+
+    border: 2px solid #55d6ff;
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+/* Efeito ao passar o mouse */
+#botaoPausa:hover {
+    background: #173653;
+    border-color: #45D483;
+    box-shadow: 0 0 12px rgba(69, 212, 131, 0.3);
+}
+
+/* Efeito ao pressionar */
+#botaoPausa:active {
+    transform: scale(0.96);
+}
+
+/* Texto de feedback das perguntas */
+#feedbackPergunta {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-top: 12px;
+}

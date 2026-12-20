@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Defensor Espacial</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main id="jogo">
+        <h1>Defensor Espacial</h1>
+
+        <canvas id="tela" width="800" height="600">
+            Seu navegador não suporta Canva.
+        </canvas>
+
+        <!-- Controles do jogo -->
+        <div id="controlesJogo">
+
+            <button id="botaoPausa">
+                PAUSAR
+            </button>
+
+        </div>
+
+
+        <!-- Painel educativo -->
+        <div id="painelPergunta">
+
+            <div id="categoriaPergunta"></div>
+
+            <h2 id="textoPergunta"></h2>
+
+            <div id="alternativas"></div>
+
+            <div id="feedbackPergunta"></div>
+
+            <button id="continuarPergunta">
+                CONTINUAR
+            </button>
+
+        </div>
+
+
+
+        <button id="reiniciar" style="display: none;">
+            JOGAR NOVAMENTE
+        </button>
+
+    </main>
+
+    <script src="js/teclado.js"></script>
+    <script src="js/nave.js"></script>
+    <script src="js/tiro.js"></script>
+    <script src="js/asteroide.js"></script>
+    <script src="js/explosao.js"></script>
+
+    <script src="js/perguntas.js"></script>
+
+    <script src="js/jogo.js"></script>
+
+</body>
+
+</html>
